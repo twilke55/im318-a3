@@ -1,7 +1,22 @@
 <hr>
 <script>
+    import {onMount} from 'svelte';
     let todoItem = $state('');
     let todoList = $state([]);
+    let storedList;
+
+    //load local storage on launch
+    onMount(() => {
+        storedList = localStorage.getItem('storedList');
+        if (storedList) {
+            todoList = JSON.parse(storedList);
+        }
+    })
+
+    //storage updates after every change
+    function updateStorage() {
+        return storedList = localStorage.setItem('storedList', JSON.stringify(todoList));
+    }
 
     function addItem(event){
         //prevent form destroying page
@@ -21,23 +36,27 @@
         //clear item from list
         todoItem = '';
 
+        updateStorage();
     }
     $inspect(todoList); 
 
     //remove any item
     function removeItem(index){
         todoList.splice(index,1);
+        updateStorage();
     }
 
     //remove done items
     function removeDone(){
         todoList = todoList.filter(item => !item.done);
+        updateStorage();
         
     }
 
     //remove all items
     function removeAll(){
         todoList = "";
+        updateStorage();
     }
     
 </script>
