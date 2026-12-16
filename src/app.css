@@ -12,6 +12,7 @@ body{
     }
     button.delete{
         background: rgb(216, 216, 216);
+        font-size: 10pt;
         border-radius: 5px;
     }
     hr{
