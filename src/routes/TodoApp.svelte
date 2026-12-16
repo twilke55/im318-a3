@@ -83,7 +83,7 @@
                 <input type="checkbox" bind:checked={item.done}>
                 <span class:done={item.done}>{item.text}</span>
                 <button type="button" class="delete" onclick={() => removeItem(index)}>x</button>
-                <button type="button" class="prio" onclick={()=> prioItem(index)}>prio</button>
+                <button type="button" class="prio" onclick={()=> prioItem(index)}>&uarr</button>
                 <hr>
             </li>
         {/each}
