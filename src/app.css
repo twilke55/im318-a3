@@ -15,6 +15,6 @@ body{
         border-radius: 5px;
     }
     hr{
-        border: 2px black;
+        border: 2px solid black;
     }
 }
