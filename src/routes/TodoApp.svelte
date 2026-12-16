@@ -75,7 +75,7 @@
             <li>
                 <input type="checkbox" bind:checked={item.done}>
                 <span class:done={item.done}>{item.text}</span>
-                <button type="button" onclick={() => removeItem(index)}>x</button>
+                <button type="button" class="extra" onclick={() => removeItem(index)}>x</button>
                 <hr>
             </li>
         {/each}
