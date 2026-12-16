@@ -83,8 +83,8 @@
     
     
 </div>
-<button type="button" onclick={()=> removeDone()}>Clear done items</button>
-<button type="button" onclick={()=> removeAll()}>Clear all items</button>
+<button type="button" class="extra" onclick={()=> removeDone()}>Clear done items</button>
+<button type="button" class="extra" onclick={()=> removeAll()}>Clear all items</button>
 <hr>
 
 <style>
