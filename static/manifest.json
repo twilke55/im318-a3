@@ -1,0 +1,14 @@
+{
+"name": "To Do!",
+"short_name": "To Do",
+"start_url": "/",
+"display": "standalone",
+"icons":[
+    {
+        "src":"todoapp.png",
+        "type": "image/png",
+        "sizes": "512x512"
+
+    }
+]
+}
